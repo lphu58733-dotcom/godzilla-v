@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="CC-BY-4.0 (model); code: MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="godzilla_bloodbath"
+version="1.0.0"
+displayName="Godzilla Bloodbath"
+logoFile="logo.png"
+credits="3D model 'Godzilla bloodbath [Analog horror]' by dinoguy263allo (CC BY 4.0). Character from the 'Godzilla: Bloodbath' analog horror by Apricotal Animations. Godzilla (c) Toho. Unofficial fan mod, non-commercial."
+authors="Converted from the Bedrock addon"
+description='''
+A 120-block Godzilla (Bloodbath) that walks the world, destroys villages and forests,
+roars, stomps and fires an atomic breath. Converted from the Bedrock addon. No other mods needed.
+'''
+
+[[dependencies.godzilla_bloodbath]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.godzilla_bloodbath]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
